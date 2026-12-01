@@ -239,7 +239,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const company = field('pilotCompany');
     const email = field('pilotEmail');
     const notes = field('pilotNotes');
-    const subject = 'SetTime 免費試點申請 from ' + company;
+    const subject = 'SetTime 候補名單申請 from ' + company;
 
     // Same bilingual labels for the FormSubmit table and the mailto body.
     const fields = [

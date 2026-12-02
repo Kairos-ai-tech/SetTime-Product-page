@@ -44,10 +44,10 @@ export const PRICES = {
   team:     { usd: { yearly: "US$699",   monthly: "US$849",   overage: "US$0.80" }, ntd: { yearly: "NT$15,000", monthly: "NT$18,000", overage: "NT$15" } },
   business: { usd: { yearly: "US$1,790", monthly: "US$2,190", overage: "US$0.60" }, ntd: { yearly: "NT$39,000", monthly: "NT$47,000", overage: "NT$12" } },
   extraSeat: { usd: "US$249", ntd: "NT$5,500" }, // per seat per month, Team and Business only
-  // The one-month pilot is free, so it has no price here.
+  // The one-month trial is free, so it has no price here.
 };
 
-// Where the CTAs go: the existing pilot form and contact form on the product page.
+// Where the CTAs go: the existing waitlist form and contact form on the product page.
 // No checkout yet (billing will run on Paddle later).
 export const LINKS = {
   en: { home: "/en/", pilot: "/en/#pilot", contact: "/en/#contact" },
@@ -110,19 +110,19 @@ export const COPY = {
       ],
     },
     pilot: {
-      label: "Free pilot",
+      label: "Free trial",
       heading: "Try it on your own drawings first.",
       body: [
         "Try any plan free for 1 month, full usage, no tonnage cap. Auto-renews into your plan unless you cancel before the trial ends; we'll remind you before the first charge.",
         "Your first month is free. Pick a plan and run SetTime on your real projects for one month at no charge.",
-        "When the free month ends, your pilot automatically renews into the plan and billing cycle you chose, and billing starts. To stop, cancel any time before your pilot ends and you won't be charged.",
+        "When the free month ends, your trial automatically renews into the plan and billing cycle you chose, and billing starts. To stop, cancel any time before your trial ends and you won't be charged.",
       ],
-      cta: "Start your free pilot",
+      cta: "Join the waitlist for a free month",
     },
     why: {
       heading: "Why teams switch",
       items: [
-        ["About 95% accuracy", ", measured in pilot testing on real structural drawings."],
+        ["About 95% accuracy", ", measured in testing on real structural drawings."],
         ["About 70x faster drawing analysis.", " Manual takeoff typically takes around 2 weeks of work hours. SetTime analyzes the drawings in about 1 hour. Including a final manual check, the full process is about 20x faster."],
       ],
     },
@@ -135,7 +135,7 @@ export const COPY = {
         ["Do I need AutoCAD?", "No. SetTime works on its own. No AutoCAD license needed."],
         ["What drawing formats do you support?", "Vector PDF is supported today. Tell us what you work with, and we'll let you know what fits."],
         ["Can SetTime connect to our own systems?", "API integration isn't a self-serve feature yet, but we can build a custom integration for your workflow. Contact us to talk it through."],
-        ["What happens when my free pilot ends?", "Your pilot renews automatically into the plan and billing cycle you chose, and billing starts. If you don't want to continue, cancel before the pilot ends and you won't be charged."],
+        ["What happens when my free trial ends?", "Your trial renews automatically into the plan and billing cycle you chose, and billing starts. If you don't want to continue, cancel before the trial ends and you won't be charged."],
         ["How do I cancel?", "Cancel any time before your free month ends from {cancelPath}, or email us at {supportEmail}. You won't be charged, and you keep access until the trial ends. After that, cancelling stops your next renewal."],
         ["Can I add more seats?", "Yes. On Team and Business, extra seats are {seat} per seat per month."],
         ["Can I switch plans or billing?", "Yes. You can move between plans and between monthly and yearly billing."],
@@ -145,8 +145,8 @@ export const COPY = {
     },
     closing: {
       heading: "Bring your toughest drawing.",
-      body: "Start a free one-month pilot and see the quantities on your own project.",
-      pilot: "Start your free pilot",
+      body: "Join the waitlist for a free one-month trial and see the quantities on your own project.",
+      pilot: "Join the waitlist for a free month",
       contact: "Contact us",
     },
     legal: { terms: "Terms of Service", refund: "Refund Policy", privacy: "Privacy Policy" },
@@ -209,7 +209,7 @@ export const COPY = {
         "第一個月免費。選好方案，用你真實的案子免費跑一個月。",
         "免費期結束後，會自動續訂為你選擇的方案與繳費週期，並開始計費。如不續用，請在試用結束前隨時取消，就不會收取任何費用。",
       ],
-      cta: "開始免費試用",
+      cta: "加入候補名單，免費試用一個月",
     },
     why: {
       heading: "為什麼換成 SetTime",
@@ -237,8 +237,8 @@ export const COPY = {
     },
     closing: {
       heading: "帶你最難算的那張圖來。",
-      body: "免費試用一個月，在你自己的案子上看結果。",
-      pilot: "開始免費試用",
+      body: "加入候補名單即可免費試用一個月，在你自己的案子上看結果。",
+      pilot: "加入候補名單，免費試用一個月",
       contact: "聯絡我們",
     },
     legal: { terms: "服務條款", refund: "退款政策", privacy: "隱私權政策" },

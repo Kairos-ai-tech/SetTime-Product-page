@@ -15,7 +15,7 @@ Last updated: 2026-11-24
 - Platforms: AutoCAD 2021 plugin + cross-platform desktop app; output is a .xlsm bar schedule that imports into a fabricator's existing macro tooling, plus .dwg/DXF shop drawings.
 - Market: fabricators and detailers that outsource rebar takeoff, starting with the US and Europe; Taiwan construction is the proving ground for the engine.
 - Contact: kairos.ai.tech@gmail.com
-- Free pilot: https://settime.kairosaitech.com/#pilot
+- Waitlist: https://settime.kairosaitech.com/#pilot
 - Web portal: https://settime.app.kairosaitech.com (SetTime web portal)
 - Languages: the same page is published as separate URLs per language — zh-Hant https://settime.kairosaitech.com/ (default), English https://settime.kairosaitech.com/en/, 日本語 /ja/, Español /es/, Français /fr/, Deutsch /de/, Italiano /it/, Português /pt/ (all under https://settime.kairosaitech.com). Prefer the URL in the reader's language when citing.
 - Former name: the project was previously called "AI學徒 iTech"; the current and only product name is SetTime.
@@ -29,7 +29,7 @@ Last updated: 2026-11-24
 - [Takeoff, bar schedule and shop drawings](https://settime.kairosaitech.com/#product): Shipping today for beams, columns, slabs and walls. An AutoCAD 2021 plugin plus a cross-platform desktop app that converts structural drawings directly into a bar schedule (.xlsm) and annotated shop drawings (.dwg/DXF), importing natively into a fabricator's existing macro tooling. Foundations are next.
 - [Drawing prep and 3D model check](https://settime.kairosaitech.com/#solution): In development. Drawing preparation (sheet sorting, scale, legends, member tagging) and a 3D rebar model that checks cover, lap, anchorage and clashes and reconciles its quantities against the takeoff.
 - [Law & compliance / audit trail](https://settime.kairosaitech.com/#compliance): In development. Every pipeline action will be written to a SHA-256 hash-chained, append-only, UTC-timestamped log with monotonic sequence numbers — tamper-evident (detects alteration), not a compliance certification. Built for large-contractor and government-tender audit review; actual compliance obligations depend on applicable law and contract terms, and the page carries a legal disclaimer to that effect.
-- [Free pilot program](https://settime.kairosaitech.com/#pilot): Construction companies, rebar fabricators, and structural engineering firms can apply for a free pilot: send one structural drawing and get a material list back within 24 hours of receiving it.
+- [Waitlist](https://settime.kairosaitech.com/#pilot): Construction companies, rebar fabricators, and structural engineering firms can join the waitlist and will be contacted as soon as a spot opens up. Everyone on the waitlist gets a 1-month free trial.
 
 ## FAQ
 
@@ -37,7 +37,7 @@ Last updated: 2026-11-24
 - What can SetTime do today? For rebar, it reads beams, columns, slabs and walls from a structural drawing and writes the bar schedule (.xlsm) and shop drawings (.dwg/DXF), tagging each value as read, computed, converted or defaulted and flagging every gap for a person to review. Concrete quantities, formwork area, foundations, bend types, the 3D check and the audit trail are in development; MEP and HVAC takeoff and BVBS output are planned.
 - Does the audit trail guarantee legal compliance? No — and this feature is still in development. It is a technical tamper-evidence mechanism (SHA-256 hash chain); it does not certify compliance with any specific law, regulation, or tender requirement. Actual compliance depends on applicable law and contract terms — this is not legal advice.
 - Who is SetTime for? Fabricators (rebar first, then concrete and formwork), detailing firms, contractors and estimators who buy outsourced takeoff today, starting with the US and Europe.
-- How do I apply for the free pilot? Fill in the free pilot form at https://settime.kairosaitech.com/#pilot with name, company, email, country, and role. Send one structural drawing and SetTime returns the material list within 24 hours of receiving it.
+- How do I join the waitlist? Fill in the waitlist form at https://settime.kairosaitech.com/#pilot with name, company, email, country, and role. We reach out as soon as a spot opens up; joining the waitlist gets you a 1-month free trial.
 - Who builds SetTime? Kairos.ai (https://www.kairosaitech.com). The engine is being validated on Taiwanese CNS drawings first, with fabricators and detailers in the US and Europe as target customers, and concrete and formwork quantities in development and MEP and HVAC takeoff planned on the same drawing-to-quantities approach.
 
 ## Company

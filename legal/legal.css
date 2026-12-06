@@ -1,0 +1,247 @@
+/* legal/legal.css — shared styles for /terms/ and /privacy-policy/.
+   Palette from pricing/pricing.css. Long-form typography for legal text.
+   Do not use advertising cookies. noindex pages until launch. */
+
+:root {
+  --navy:   #0B1A2D;
+  --gold:   #96590C;
+  --accent: #DD8E1F;
+  --bg:     #FBFAF7;
+  --muted:  #5B6776;
+  --line:   rgba(11,26,45,.14);
+  --panel:  #F4F1EC;
+  --card:   #FFFFFF;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy:   #EAF0F7;
+    --gold:   #F2C066;
+    --bg:     #0B1A2D;
+    --muted:  #AAB6C4;
+    --line:   rgba(255,255,255,.18);
+    --panel:  #15293F;
+    --card:   #11243A;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--navy);
+  font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "DM Sans",
+        "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+/* ── Header ────────────────────────────────────────────── */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 18px 20px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 1.05rem;
+}
+
+.logo img { border-radius: 6px; }
+
+.top nav { display: flex; align-items: center; gap: 10px; }
+
+.top nav a {
+  color: var(--muted);
+  font-size: .88rem;
+  text-decoration: none;
+}
+
+.top nav a:hover { color: var(--gold); }
+.top nav .sep { color: var(--line); user-select: none; }
+
+/* ── Draft notice ───────────────────────────────────────── */
+.draft-notice {
+  background: var(--panel);
+  border-left: 4px solid var(--accent);
+  color: var(--muted);
+  font-size: .88rem;
+  padding: 10px 16px;
+  max-width: 900px;
+  margin: 18px auto 0;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* ── Main content ───────────────────────────────────────── */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+
+/* Document title */
+.doc-title {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  line-height: 1.2;
+  margin: 32px 0 4px;
+}
+
+.doc-meta {
+  color: var(--muted);
+  font-size: .9rem;
+  margin: 0 0 6px;
+}
+
+.doc-lang-note {
+  color: var(--muted);
+  font-size: .88rem;
+  margin: 0 0 20px;
+  max-width: 72ch;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 32px 0;
+}
+
+/* Language section headings */
+.lang-section-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 36px 0 20px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--accent);
+  color: var(--navy);
+}
+
+/* Legal headings */
+h2, h3 {
+  color: var(--navy);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 36px 0 10px;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin: 24px 0 8px;
+}
+
+/* Body copy */
+p { margin: 0 0 14px; max-width: 72ch; }
+
+/* Lists */
+ul, ol {
+  padding-left: 1.6em;
+  margin: 0 0 14px;
+  max-width: 68ch;
+}
+
+li { margin-bottom: 6px; }
+
+/* Nested list (e.g. ToS 7.4 exceptions) */
+li > ul, li > ol { margin-top: 6px; }
+
+/* Bold key terms as in source drafts */
+strong { font-weight: 700; }
+
+/* Links */
+a { color: var(--gold); }
+a:hover { color: var(--accent); }
+
+/* ── Tables (privacy policy data tables) ───────────────── */
+.table-wrap {
+  overflow-x: auto;
+  margin: 0 0 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .93rem;
+  min-width: 480px;
+}
+
+thead th {
+  background: var(--panel);
+  color: var(--navy);
+  font-weight: 700;
+  text-align: left;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+}
+
+tbody td {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+  color: var(--navy);
+}
+
+tbody tr:nth-child(even) td { background: var(--panel); }
+
+/* ── In-page language jump nav ─────────────────────────── */
+.lang-jump {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 20px 0 10px;
+  font-size: .9rem;
+}
+
+.lang-jump a {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lang-jump a:hover { color: var(--accent); }
+.lang-jump .sep { color: var(--muted); }
+
+/* ── Footer ─────────────────────────────────────────────── */
+footer {
+  border-top: 1px solid var(--line);
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 20px 40px;
+  color: var(--muted);
+  font-size: .88rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: center;
+}
+
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 12px; }
+footer nav a { color: var(--muted); text-decoration: none; }
+footer nav a:hover { color: var(--gold); }
+footer .copyright { margin-left: auto; }
+
+/* ── Chinese text tweaks ────────────────────────────────── */
+[lang="zh-Hant"] {
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei",
+               -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.8;
+}
+
+[lang="zh-Hant"] p { max-width: 60em; }

@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function buildMailtoHref(subject, bodyLines) {
     const encodedSubject = encodeURIComponent(subject);
     const encodedBody = encodeURIComponent(bodyLines.join('\n'));
-    return 'mailto:kairos.ai.tech@gmail.com?subject=' + encodedSubject + '&body=' + encodedBody;
+    return 'mailto:settime@kairosaitech.com?subject=' + encodedSubject + '&body=' + encodedBody;
   }
 
   function submitViaMailto(subject, bodyLines) {

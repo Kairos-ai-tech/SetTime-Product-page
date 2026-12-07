@@ -23,7 +23,7 @@ outsourced takeoff today. The engine is being validated on Taiwanese (CNS) drawi
 2. Takeoff + bar schedule count bars by member and floor → .xlsm schedule         (shipping: beams, columns, slabs, walls)
         │
         ▼
-3. Shop drawings          bar marks and notes on the drawing → .dwg / DXF         (shipping: beams, columns, slabs, walls)
+3. Shop drawings          bar marks and notes on the drawing → DXF         (shipping: beams, columns, slabs, walls)
         │
         ▼
 4. 3D check               cover, lap, anchorage, clashes, quantity cross-check    (in development)
@@ -34,10 +34,8 @@ outsourced takeoff today. The engine is being validated on Taiwanese (CNS) drawi
 
 ## Shipping Today
 
-An AutoCAD 2021 plugin plus a cross-platform desktop app (Avalonia) that
-converts beam, column, slab and wall drawings into a bar schedule (`.xlsm`) and
-annotated shop drawings (`.dwg` / DXF), importing natively into a
-fabricator's existing macro tooling. A tunable Style Guide rules engine
+A web app (https://settime.app.kairosaitech.com) that converts beam, column,
+slab and wall drawings into a bar schedule (`.xlsm`) and DXF shop drawings. A tunable Style Guide rules engine
 adapts the takeoff to firm-specific drafting conventions, and a source trace
 marks each value as read, computed, converted or defaulted.
 
@@ -68,7 +66,7 @@ outsourced takeoff today, starting with the US and Europe.
 
 | Current method | Upside | Gap | SetTime |
 |---|---|---|---|
-| Offshore outsourced takeoff | Low per-tonne rate | Days to deliver; checking depends on people | One drawing back in 24 hours, every flag listed |
+| Offshore outsourced takeoff | Low per-tonne rate | Days to deliver; checking depends on people | One drawing in, every flag listed |
 | AI takeoff with human QA | Fast first draft | Quantities first; bar schedule and shop drawings not listed | Takeoff, bar schedule and shop drawings in one run |
 | CAD add-ons run by an operator | Familiar to local detailers | Needs a CAD seat and a trained operator | Upload a drawing, review the flags |
 | 3D BIM detailing suites | Deep detailing, machine formats | Needs a 3D model first | Starts from the 2D drawing you already have |
@@ -102,7 +100,7 @@ are planned.
 
 | Layer | Technologies |
 |-------|-------------|
-| Takeoff and drawing automation | AutoCAD 2021 plugin, .NET, Avalonia (cross-platform desktop) |
+| Takeoff and drawing automation | Web app, .NET |
 | Web / product page | Vanilla HTML/CSS/JS, Three.js (building-frame backdrop, page-wide) |
 | Audit trail | SHA-256 hash chaining, append-only JSONL storage |
 
@@ -143,7 +141,7 @@ building AI systems from 0 to 1.
 We welcome contractors, fabricators, structural engineers, developers,
 government agencies, and investors interested in SetTime to get in touch.
 
-- Free pilot program: apply via the [product page](https://settime.kairosaitech.com/#pilot)
-  with name, company, email, country, and role. Send one structural drawing and get the material list back within 24 hours of receiving it.
-- Email: kairos.ai.tech@gmail.com
+- Request access via the [product page](https://settime.kairosaitech.com/#pilot)
+  with name, company, email, country, and role. You get an invitation to the web app and run your own drawings.
+- Email: settime@kairosaitech.com
 - Website: [Kairos.ai](https://www.kairosaitech.com)

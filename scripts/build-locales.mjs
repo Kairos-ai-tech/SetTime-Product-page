@@ -31,31 +31,31 @@ const OG_LOCALE = { en: "en_US", ja: "ja_JP", es: "es_ES", fr: "fr_FR", de: "de_
 const META = {
   en: {
     title: "SetTime | AI Preconstruction: Rebar, Concrete & Formwork",
-    description: "SetTime is AI preconstruction software for fabricators: from months to minutes. Rebar takeoff, bar schedule (.xlsm) and shop drawings (.dwg/DXF) are shipping via an AutoCAD 2021 plugin and desktop app; concrete and formwork quantities are in development; MEP and HVAC are planned. Built by Kairos.ai. Send one drawing for a free takeoff within 24 hours.",
+    description: "SetTime is AI preconstruction software for fabricators: from months to minutes. Rebar takeoff, bar schedule (.xlsm) and shop drawings (DXF) are shipping in the SetTime web app; concrete and formwork quantities are in development; MEP and HVAC are planned. Built by Kairos.ai. Request access and run your own drawings.",
   },
   ja: {
     title: "SetTime | AI プレコンストラクション：鉄筋・コンクリート・型枠",
-    description: "SetTime は加工会社向けの AI プレコンストラクション・ソフトウェアで、数か月から数分へ。鉄筋の積算、加工表（.xlsm）、加工図（.dwg/DXF）は AutoCAD 2021 プラグインとデスクトップ版で提供中、コンクリート・型枠の数量は開発中、設備（MEP）と空調（HVAC）は計画中。Kairos.ai 開発。図面を 1 枚送るだけで、24 時間以内に無料で積算します。",
+    description: "SetTime は加工会社向けの AI プレコンストラクション・ソフトウェアで、数か月から数分へ。鉄筋の積算、加工表（.xlsm）、加工図（DXF）は Web アプリで提供中、コンクリート・型枠の数量は開発中、設備（MEP）と空調（HVAC）は計画中。Kairos.ai 開発。利用を申し込めば、ご自身の図面で試せます。",
   },
   es: {
     title: "SetTime | Preconstrucción con IA: armaduras, hormigón y encofrado",
-    description: "SetTime es software de preconstrucción con IA para fabricantes: de meses a minutos. El cómputo de armaduras, la lista (.xlsm) y los planos de taller (.dwg/DXF) ya están disponibles con plugin de AutoCAD 2021 y app de escritorio; hormigón y encofrado están en desarrollo; instalaciones (MEP) y climatización (HVAC) están planificadas. Desarrollado por Kairos.ai. Envíe un plano y reciba el cómputo gratis en 24 horas.",
+    description: "SetTime es software de preconstrucción con IA para fabricantes: de meses a minutos. El cómputo de armaduras, la lista (.xlsm) y los planos de taller (DXF) ya están disponibles en la app web; hormigón y encofrado están en desarrollo; instalaciones (MEP) y climatización (HVAC) están planificadas. Desarrollado por Kairos.ai. Solicite acceso y pruebe con sus propios planos.",
   },
   fr: {
     title: "SetTime | Préconstruction par IA : armatures, béton et coffrage",
-    description: "SetTime est un logiciel de préconstruction par IA pour les fabricants : des mois aux minutes. Le métré d'armatures, la nomenclature (.xlsm) et les plans d'atelier (.dwg/DXF) sont disponibles via un plugin AutoCAD 2021 et une application de bureau ; béton et coffrage sont en développement ; lots techniques (MEP) et CVC (HVAC) sont prévus. Développé par Kairos.ai. Envoyez un plan, métré gratuit sous 24 heures.",
+    description: "SetTime est un logiciel de préconstruction par IA pour les fabricants : des mois aux minutes. Le métré d'armatures, la nomenclature (.xlsm) et les plans d'atelier (DXF) sont disponibles dans l'application web ; béton et coffrage sont en développement ; lots techniques (MEP) et CVC (HVAC) sont prévus. Développé par Kairos.ai. Demandez l'accès et testez vos propres plans.",
   },
   de: {
     title: "SetTime | KI-Bauvorbereitung: Bewehrung, Beton und Schalung",
-    description: "SetTime ist KI-Software für die Bauvorbereitung (Preconstruction) in Betrieben: von Monaten auf Minuten. Bewehrungsermittlung, Liste (.xlsm) und Werkstattzeichnungen (.dwg/DXF) sind per AutoCAD-2021-Plugin und Desktop-App verfügbar; Beton und Schalung sind in Entwicklung; MEP und HVAC sind geplant. Entwickelt von Kairos.ai. Einen Plan senden, kostenlose Ermittlung binnen 24 Stunden.",
+    description: "SetTime ist KI-Software für die Bauvorbereitung (Preconstruction) in Betrieben: von Monaten auf Minuten. Bewehrungsermittlung, Liste (.xlsm) und Werkstattzeichnungen (DXF) sind in der Web-App verfügbar; Beton und Schalung sind in Entwicklung; MEP und HVAC sind geplant. Entwickelt von Kairos.ai. Zugang anfragen und eigene Pläne prüfen.",
   },
   it: {
     title: "SetTime | Precostruzione con IA: armature, calcestruzzo e casseratura",
-    description: "SetTime è software di precostruzione con IA per le officine: da mesi a minuti. Computo armature, distinta (.xlsm) e disegni di officina (.dwg/DXF) sono disponibili con plugin AutoCAD 2021 e app desktop; calcestruzzo e casseratura sono in sviluppo; impianti (MEP) e climatizzazione (HVAC) sono pianificati. Sviluppato da Kairos.ai. Invii un disegno, computo gratuito entro 24 ore.",
+    description: "SetTime è software di precostruzione con IA per le officine: da mesi a minuti. Computo armature, distinta (.xlsm) e disegni di officina (DXF) sono disponibili nell'app web; calcestruzzo e casseratura sono in sviluppo; impianti (MEP) e climatizzazione (HVAC) sono pianificati. Sviluppato da Kairos.ai. Richieda l'accesso e provi con i suoi disegni.",
   },
   pt: {
     title: "SetTime | Pré-construção com IA: armaduras, concreto e fôrmas",
-    description: "O SetTime é software de pré-construção com IA para fabricantes: de meses a minutos. O levantamento de armaduras, a lista (.xlsm) e os desenhos de oficina (.dwg/DXF) já estão disponíveis com plugin AutoCAD 2021 e app desktop; concreto e fôrmas estão em desenvolvimento; instalações (MEP) e climatização (HVAC) estão planejadas. Desenvolvido pela Kairos.ai. Envie um desenho e receba o levantamento grátis em 24 horas.",
+    description: "O SetTime é software de pré-construção com IA para fabricantes: de meses a minutos. O levantamento de armaduras, a lista (.xlsm) e os desenhos de oficina (DXF) já estão disponíveis no app web; concreto e fôrmas estão em desenvolvimento; instalações (MEP) e climatização (HVAC) estão planejadas. Desenvolvido pela Kairos.ai. Solicite acesso e teste com seus próprios desenhos.",
   },
 };
 

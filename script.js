@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function buildMailtoHref(subject, bodyLines) {
     const encodedSubject = encodeURIComponent(subject);
     const encodedBody = encodeURIComponent(bodyLines.join('\n'));
-    return 'mailto:kairos.ai.tech@gmail.com?subject=' + encodedSubject + '&body=' + encodedBody;
+    return 'mailto:settime@kairosaitech.com?subject=' + encodedSubject + '&body=' + encodedBody;
   }
 
   function submitViaMailto(subject, bodyLines) {
@@ -239,7 +239,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const company = field('pilotCompany');
     const email = field('pilotEmail');
     const notes = field('pilotNotes');
-    const subject = 'SetTime 免費試點申請 from ' + company;
+    const subject = 'SetTime 申請使用 from ' + company;
 
     // Same bilingual labels for the FormSubmit table and the mailto body.
     const fields = [
